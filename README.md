@@ -1,6 +1,6 @@
 # Hi, I'm Livia
 
-I'm a Software Engineer for Agentic Systems at [Customer.io](https://customer.io), working remotely from Brașov, Romania.
+I'm a Software Engineer, Agentic Systems, at [Customer.io](https://customer.io), working remotely from Brașov, Romania.
 
 I build what AI agents need to do real operational work: the tools they call, the permissions that limit them, and the audit trail of what they did and for whom. Agents use the same front door as people, and leave the same footprints.
 
